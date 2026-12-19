@@ -1,0 +1,119 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample rows standing in for a4 (demographics joined to purchases) */
+5          data a4;
+6            input brand age_group_male age_group_female education_level_male education_level_female occupation_code_male occupation_code_female;
+7            datalines;
+88         ;
+89         run;
+
+NOTE: The data set WORK.A4 has 80 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         data a4;
+92         set a4;
+93         length brand_name $10.;
+94         if brand = 3 then brand_name = 'Schick';
+95         if brand = 2 then brand_name = 'Gillette';
+96         if brand = 1 then brand_name = 'BIC';
+97         run;
+
+NOTE: There were 80 observations read from the data set WORK.A4.
+NOTE: The data set WORK.A4 has 80 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+98
+99         data chi1;
+100        set a4;
+101        run;
+
+NOTE: There were 80 observations read from the data set WORK.A4.
+NOTE: The data set WORK.CHI1 has 80 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103        proc freq data=chi1;
+104        tables brand_name*age_group_male / chisq;
+105        run;
+NOTE: There were 80 observations read from the data set WORK.CHI1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106
+107        proc freq data=chi1;
+108        tables brand_name*age_group_female / chisq;
+109        run;
+NOTE: There were 80 observations read from the data set WORK.CHI1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+110
+111        data chi2;
+112        set chi1;
+113        if education_level_male = 1 then education_level_male = 2;
+114        if education_level_female = 1 then education_level_female = 2;
+115        run;
+
+NOTE: There were 80 observations read from the data set WORK.CHI1.
+NOTE: The data set WORK.CHI2 has 80 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        proc freq data=chi2;
+118        tables brand_name*education_level_male / chisq;
+119        run;
+NOTE: There were 80 observations read from the data set WORK.CHI2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120
+121        proc freq data=chi2;
+122        tables brand_name*education_level_female / chisq;
+123        run;
+NOTE: There were 80 observations read from the data set WORK.CHI2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124
+125        proc freq data=chi2;
+126        tables brand_name*occupation_code_male / chisq;
+127        run;
+NOTE: There were 80 observations read from the data set WORK.CHI2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+128
+129        proc freq data=chi2;
+130        tables brand_name*occupation_code_female / chisq;
+131        run;
+NOTE: There were 80 observations read from the data set WORK.CHI2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

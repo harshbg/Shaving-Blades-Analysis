@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_brand_grouping",
+  "source_file": "Project_New.sas",
+  "source_blob_sha": "44fbb19f40251a6aa79ba5e541c23905d07f7e78",
+  "source_commit": "2e8a93417216a1b5566a4fbf8efb500c47abafc5",
+  "notes": "Brand and gender grouping of product lines (lines 264-375) run on 60 sample rows standing in for combined1."
+}

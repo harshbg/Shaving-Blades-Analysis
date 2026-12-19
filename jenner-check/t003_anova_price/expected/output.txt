@@ -1,0 +1,283 @@
+                                          ANOVA: Brand vs Total Weighted Price   13:17 Saturday, December 19, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              brand            3  1 2 3   
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                          ANOVA: Brand vs Total Weighted Price   13:17 Saturday, December 19, 2026     2
+
+                                                   The GLM Procedure
+                                        Dependent Variable: total_weightedprice                
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   2  16.62577719   8.31288859     21.24    <.0001
+                        Error                  87  34.05133521   0.39139466                    
+                        Corrected Total        89  50.67711240                                 
+
+                                R-Square  Coeff Var  Root MSE  total_weightedprice Mean
+                                --------  ---------  --------  ------------------------
+                                0.328073   14.52398  0.625615                  4.307467
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            brand            2  16.62577719   8.31288859     21.24    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            brand            2  16.62577719   8.31288859     21.24    <.0001
+
+                                                Means for Effect: brand        
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         1          3.81597   0.45644        33
+                                         2          4.41118   0.66856        39
+                                         3          4.98383   0.78213        18
+
+                              Tukey's Studentized Range (HSD) Test for total_weightedprice
+
+                                             
+                              -----------------------------------  --------
+                              Alpha                                    0.05
+                              Error Degrees of Freedom                   87
+                              Error Mean Square                    0.391395
+                              Critical Value of Studentized Range   3.37216
+
+                            Comparisons significant at the 0.05 level are indicated by ***.                  
+
+           brand Comparison  Difference Between Means  Simultaneous 95% Confidence Limits                    
+           ----------------  ------------------------  ----------------------------------  --------  --------
+           3 - 2                               0.5727                              0.1476    0.9977  ***     
+           3 - 1                               1.1679                              0.7308    1.6050  ***     
+           2 - 3                              -0.5727                             -0.9977   -0.1476  ***     
+           2 - 1                               0.5952                              0.2424    0.9480  ***     
+           1 - 3                              -1.1679                             -1.6050   -0.7308  ***     
+           1 - 2                              -0.5952                             -0.9480   -0.2424  ***     
+
+                                          ANOVA: Brand vs Total Weighted Price   13:17 Saturday, December 19, 2026     3
+
+                                                                                total_
+                     Obs    f       form            outlet    brand    d    weightedprice    panid
+
+                       1    NONE    SINGLE BLADE      DR        1      2        3.145         1000
+                       2    C       SINGLE BLADE      GR        3      1        5.105         1001
+                       3    C       TWIN BLADE        DR        1      1        3.509         1002
+                       4    C       TRIPLE BLADE      GR        3      1        5.740         1003
+                       5    C       SINGLE BLADE      GR        2      1        4.153         1004
+                       6    A       TWIN BLADE        DR        3      1        4.614         1005
+                       7    A       TRIPLE BLADE      GR        2      1        4.314         1006
+                       8    B       SINGLE BLADE      DR        3      0        4.872         1007
+                       9    A       SINGLE BLADE      DR        2      2        3.864         1008
+                      10    B       TWIN BLADE        GR        1      1        4.467         1009
+
+                                         ANOVA: Display vs Total Weighted Price                                        4
+                                                                                 13:17 Saturday, December 19, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              d                3  0 1 2   
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                         ANOVA: Display vs Total Weighted Price                                        5
+                                                                                 13:17 Saturday, December 19, 2026
+
+                                                   The GLM Procedure
+                                        Dependent Variable: total_weightedprice                
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   2   3.36959633   1.68479816      3.10    0.0501
+                        Error                  87  47.30751607   0.54376455                    
+                        Corrected Total        89  50.67711240                                 
+
+                                R-Square  Coeff Var  Root MSE  total_weightedprice Mean
+                                --------  ---------  --------  ------------------------
+                                0.066491   17.11920  0.737404                  4.307467
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            d                2  3.36959633   1.68479816      3.10    0.0501
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            d                2   3.36959633   1.68479816      3.10    0.0501
+
+                                                  Means for Effect: d          
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         0          4.00773   0.69730        26
+                                         1          4.39913   0.69041        38
+                                         2          4.47323   0.83703        26
+
+                              Tukey's Studentized Range (HSD) Test for total_weightedprice
+
+                                             
+                              -----------------------------------  --------
+                              Alpha                                    0.05
+                              Error Degrees of Freedom                   87
+                              Error Mean Square                    0.543765
+                              Critical Value of Studentized Range   3.37216
+
+                            Comparisons significant at the 0.05 level are indicated by ***.                
+
+             d Comparison  Difference Between Means  Simultaneous 95% Confidence Limits                    
+             ------------  ------------------------  ----------------------------------  --------  --------
+             2 - 1                           0.0741                             -0.3734    0.5216          
+             2 - 0                           0.4655                             -0.0222    0.9532          
+             1 - 2                          -0.0741                             -0.5216    0.3734          
+             1 - 0                           0.3914                             -0.0561    0.8389          
+             0 - 2                          -0.4655                             -0.9532    0.0222          
+             0 - 1                          -0.3914                             -0.8389    0.0561          
+
+                                         ANOVA: Feature vs Total Weighted Price                                        6
+                                                                                 13:17 Saturday, December 19, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                             Class       Levels  Values    
+                                             --------  --------  ----------
+                                             f                4  A B C NONE
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                         ANOVA: Feature vs Total Weighted Price                                        7
+                                                                                 13:17 Saturday, December 19, 2026
+
+                                                   The GLM Procedure
+                                        Dependent Variable: total_weightedprice                
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   0.69109961   0.23036654      0.40    0.7560
+                        Error                  86  49.98601279   0.58123271                    
+                        Corrected Total        89  50.67711240                                 
+
+                                R-Square  Coeff Var  Root MSE  total_weightedprice Mean
+                                --------  ---------  --------  ------------------------
+                                0.013637   17.69918  0.762386                  4.307467
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            f                3  0.69109961   0.23036654      0.40    0.7560
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            f                3   0.69109961   0.23036654      0.40    0.7560
+
+                                                  Means for Effect: f          
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         A          4.16640   0.84649        20
+                                         B          4.27771   0.69396        24
+                                         C          4.38563   0.68021        27
+                                         NONE       4.38247   0.85847        19
+
+                              Tukey's Studentized Range (HSD) Test for total_weightedprice
+
+                                             
+                              -----------------------------------  --------
+                              Alpha                                    0.05
+                              Error Degrees of Freedom                   86
+                              Error Mean Square                    0.581233
+                              Critical Value of Studentized Range   3.70522
+
+                            Comparisons significant at the 0.05 level are indicated by ***.                
+
+             f Comparison  Difference Between Means  Simultaneous 95% Confidence Limits                    
+             ------------  ------------------------  ----------------------------------  --------  --------
+             C - NONE                        0.0032                             -0.5950    0.6013          
+             C - B                           0.1079                             -0.4524    0.6683          
+             C - A                           0.2192                             -0.3701    0.8085          
+             NONE - C                       -0.0032                             -0.6013    0.5950          
+             NONE - B                        0.1048                             -0.5086    0.7181          
+             NONE - A                        0.2161                             -0.4238    0.8560          
+             B - C                          -0.1079                             -0.6683    0.4524          
+             B - NONE                       -0.1048                             -0.7181    0.5086          
+             B - A                           0.1113                             -0.4934    0.7161          
+             A - C                          -0.2192                             -0.8085    0.3701          
+             A - NONE                       -0.2161                             -0.8560    0.4238          
+             A - B                          -0.1113                             -0.7161    0.4934          
+
+                                          ANOVA: Form vs Total Weighted Price    13:17 Saturday, December 19, 2026     8
+
+                                                   The GLM Procedure
+                                                Class Level Information                 
+
+                                Class       Levels  Values                              
+                                --------  --------  ------------------------------------
+                                form             3  SINGLE BLADE TRIPLE BLADE TWIN BLADE
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                          ANOVA: Form vs Total Weighted Price    13:17 Saturday, December 19, 2026     9
+
+                                                   The GLM Procedure
+                                        Dependent Variable: total_weightedprice                
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   2   0.31511758   0.15755879      0.27    0.7624
+                        Error                  87  50.36199482   0.57887350                    
+                        Corrected Total        89  50.67711240                                 
+
+                                R-Square  Coeff Var  Root MSE  total_weightedprice Mean
+                                --------  ---------  --------  ------------------------
+                                0.006218   17.66322  0.760837                  4.307467
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            form             2  0.31511758   0.15755879      0.27    0.7624
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            form             2   0.31511758   0.15755879      0.27    0.7624
+
+                                                 Means for Effect: form          
+
+                                       Level             Mean   Std Dev         N
+                                       ------------  --------  --------  --------
+                                       SINGLE BLADE   4.37226   0.79452        39
+                                       TRIPLE BLADE   4.28015   0.70153        26
+                                       TWIN BLADE     4.23480   0.76568        25
+
+                              Tukey's Studentized Range (HSD) Test for total_weightedprice
+
+                                             
+                              -----------------------------------  --------
+                              Alpha                                    0.05
+                              Error Degrees of Freedom                   87
+                              Error Mean Square                    0.578874
+                              Critical Value of Studentized Range   3.37216
+
+                            Comparisons significant at the 0.05 level are indicated by ***.                       
+
+     form Comparison              Difference Between Means  Simultaneous 95% Confidence Limits                    
+     ---------------------------  ------------------------  ----------------------------------  --------  --------
+     SINGLE BLADE - TRIPLE BLADE                    0.0921                             -0.3672    0.5514          
+     SINGLE BLADE - TWIN BLADE                      0.1375                             -0.3274    0.6023          
+     TRIPLE BLADE - SINGLE BLADE                   -0.0921                             -0.5514    0.3672          
+     TRIPLE BLADE - TWIN BLADE                      0.0454                             -0.4628    0.5535          
+     TWIN BLADE - SINGLE BLADE                     -0.1375                             -0.6023    0.3274          
+     TWIN BLADE - TRIPLE BLADE                     -0.0454                             -0.5535    0.4628          
+

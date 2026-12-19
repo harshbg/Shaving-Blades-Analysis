@@ -1,0 +1,91 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample rows standing in for a6 (weighted price per panelist/brand); FORM values use underscores for the inline input */
+5          data a6;
+6            length f $4 form $12 outlet $2;
+7            input brand d f $ form $ outlet $ total_weightedprice panid;
+8            form = translate(form,' ','_');
+9            datalines;
+100        ;
+101        run;
+
+NOTE: The data set WORK.A6 has 90 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103        title1 'ANOVA: Brand vs Total Weighted Price';
+104        proc glm data = a6;
+105        class brand;
+106        model total_weightedprice = brand;
+107        means brand / tukey alpha = 0.05;
+108        run;
+109
+110        proc print data=a6 (obs=10); run;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.22 seconds
+      cpu time            0.22 seconds
+      
+
+
+NOTE: There were 10 observations read from the data set WORK.A6.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111
+112        proc sql;
+113           create table minmax as
+114           select brand, outlet, total_weightedprice, min(total_weightedprice) as min, max(total_weightedprice) as max
+115           from a6
+116           group by brand, outlet;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.MINMAX created, with 90 rows and 5 columns.
+117        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+118
+119        title1 'ANOVA: Display vs Total Weighted Price';
+120        proc glm data = a6;
+121        class d;
+122        model total_weightedprice = d;
+123        means d / tukey alpha = 0.05;
+124        run;
+125
+126        title1 'ANOVA: Feature vs Total Weighted Price';
+127        proc glm data = a6;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.21 seconds
+      cpu time            0.21 seconds
+      
+
+128        class f;
+129        model total_weightedprice = f;
+130        means f / tukey alpha = 0.05;
+131        run;
+132
+133        title1 'ANOVA: Form vs Total Weighted Price';
+134        proc glm data = a6;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.45 seconds
+      cpu time            0.45 seconds
+      
+
+135        class form;
+136        model total_weightedprice = form;
+137        means form / tukey alpha = 0.05;
+138        run;
+139
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.21 seconds
+      cpu time            0.21 seconds
+      
+
