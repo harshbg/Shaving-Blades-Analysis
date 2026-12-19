@@ -1,0 +1,274 @@
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     1
+
+                                                   The FREQ Procedure
+
+                                         Table of brand_name by age_group_male
+
+                        brand_name     age_group_male
+
+                        Frequency|
+                        Percent  |
+                        Row Pct  |
+                        Col Pct  |       1|       2|       3|       4|       5|       6|  Total
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        BIC      |      7 |      8 |      5 |      3 |      0 |      5 |     28
+                                 |   8.75 |  10.00 |   6.25 |   3.75 |   0.00 |   6.25 |  35.00
+                                 |  25.00 |  28.57 |  17.86 |  10.71 |   0.00 |  17.86 |
+                                 |  31.82 |  50.00 |  38.46 |  33.33 |   0.00 |  38.46 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Gillette |      8 |      5 |      4 |      2 |      3 |      4 |     26
+                                 |  10.00 |   6.25 |   5.00 |   2.50 |   3.75 |   5.00 |  32.50
+                                 |  30.77 |  19.23 |  15.38 |   7.69 |  11.54 |  15.38 |
+                                 |  36.36 |  31.25 |  30.77 |  22.22 |  42.86 |  30.77 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Schick   |      7 |      3 |      4 |      4 |      4 |      4 |     26
+                                 |   8.75 |   3.75 |   5.00 |   5.00 |   5.00 |   5.00 |  32.50
+                                 |  26.92 |  11.54 |  15.38 |  15.38 |  15.38 |  15.38 |
+                                 |  31.82 |  18.75 |  30.77 |  44.44 |  57.14 |  30.77 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Total          22       16       13        9        7       13       80
+                                    27.50    20.00    16.25    11.25     8.75    16.25   100.00
+
+                                  Statistics for Table of brand_name by age_group_male
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    10      6.9556    0.7296
+                                 Likelihood Ratio Chi-Square   10      9.1804    0.5151
+                                 Mantel-Haenszel Chi-Square     1      0.6931    0.4051
+                                 Phi Coefficient                       0.2949
+                                 Contingency Coefficient               0.2828
+                                 Cramer's V                            0.2085
+
+            WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     2
+
+                                                   The FREQ Procedure
+
+                                        Table of brand_name by age_group_female
+
+                        brand_name     age_group_female
+
+                        Frequency|
+                        Percent  |
+                        Row Pct  |
+                        Col Pct  |       1|       2|       3|       4|       5|       6|  Total
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        BIC      |      3 |      3 |      2 |      6 |      5 |      9 |     28
+                                 |   3.75 |   3.75 |   2.50 |   7.50 |   6.25 |  11.25 |  35.00
+                                 |  10.71 |  10.71 |   7.14 |  21.43 |  17.86 |  32.14 |
+                                 |  37.50 |  27.27 |  13.33 |  50.00 |  26.32 |  60.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Gillette |      3 |      6 |      6 |      4 |      5 |      2 |     26
+                                 |   3.75 |   7.50 |   7.50 |   5.00 |   6.25 |   2.50 |  32.50
+                                 |  11.54 |  23.08 |  23.08 |  15.38 |  19.23 |   7.69 |
+                                 |  37.50 |  54.55 |  40.00 |  33.33 |  26.32 |  13.33 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Schick   |      2 |      2 |      7 |      2 |      9 |      4 |     26
+                                 |   2.50 |   2.50 |   8.75 |   2.50 |  11.25 |   5.00 |  32.50
+                                 |   7.69 |   7.69 |  26.92 |   7.69 |  34.62 |  15.38 |
+                                 |  25.00 |  18.18 |  46.67 |  16.67 |  47.37 |  26.67 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Total           8       11       15       12       19       15       80
+                                    10.00    13.75    18.75    15.00    23.75    18.75   100.00
+
+                                 Statistics for Table of brand_name by age_group_female
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    10     14.0947    0.1687
+                                 Likelihood Ratio Chi-Square   10     14.4982    0.1515
+                                 Mantel-Haenszel Chi-Square     1      0.2791    0.5973
+                                 Phi Coefficient                       0.4197
+                                 Contingency Coefficient               0.3870
+                                 Cramer's V                            0.2968
+
+            WARNING: 72% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     3
+
+                                                   The FREQ Procedure
+
+                                      Table of brand_name by education_level_male
+
+                                 brand_name     education_level_male
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       2|       3|       4|       5|  Total
+                                 ---------+--------+--------+--------+--------+
+                                 BIC      |     11 |      4 |      8 |      5 |     28
+                                          |  13.75 |   5.00 |  10.00 |   6.25 |  35.00
+                                          |  39.29 |  14.29 |  28.57 |  17.86 |
+                                          |  30.56 |  25.00 |  53.33 |  38.46 |
+                                 ---------+--------+--------+--------+--------+
+                                 Gillette |     15 |      6 |      3 |      2 |     26
+                                          |  18.75 |   7.50 |   3.75 |   2.50 |  32.50
+                                          |  57.69 |  23.08 |  11.54 |   7.69 |
+                                          |  41.67 |  37.50 |  20.00 |  15.38 |
+                                 ---------+--------+--------+--------+--------+
+                                 Schick   |     10 |      6 |      4 |      6 |     26
+                                          |  12.50 |   7.50 |   5.00 |   7.50 |  32.50
+                                          |  38.46 |  23.08 |  15.38 |  23.08 |
+                                          |  27.78 |  37.50 |  26.67 |  46.15 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          36       16       15       13       80
+                                             45.00    20.00    18.75    16.25   100.00
+
+                               Statistics for Table of brand_name by education_level_male
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6      6.3649    0.3836
+                                 Likelihood Ratio Chi-Square    6      6.4730    0.3723
+                                 Mantel-Haenszel Chi-Square     1      0.0109    0.9168
+                                 Phi Coefficient                       0.2821
+                                 Contingency Coefficient               0.2715
+                                 Cramer's V                            0.1995
+
+            WARNING: 42% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     4
+
+                                                   The FREQ Procedure
+
+                                     Table of brand_name by education_level_female
+
+                                 brand_name     education_level_female
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       2|       3|       4|       5|  Total
+                                 ---------+--------+--------+--------+--------+
+                                 BIC      |     10 |      6 |      8 |      4 |     28
+                                          |  12.50 |   7.50 |  10.00 |   5.00 |  35.00
+                                          |  35.71 |  21.43 |  28.57 |  14.29 |
+                                          |  35.71 |  28.57 |  53.33 |  25.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Gillette |      8 |      7 |      4 |      7 |     26
+                                          |  10.00 |   8.75 |   5.00 |   8.75 |  32.50
+                                          |  30.77 |  26.92 |  15.38 |  26.92 |
+                                          |  28.57 |  33.33 |  26.67 |  43.75 |
+                                 ---------+--------+--------+--------+--------+
+                                 Schick   |     10 |      8 |      3 |      5 |     26
+                                          |  12.50 |  10.00 |   3.75 |   6.25 |  32.50
+                                          |  38.46 |  30.77 |  11.54 |  19.23 |
+                                          |  35.71 |  38.10 |  20.00 |  31.25 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          28       21       15       16       80
+                                             35.00    26.25    18.75    20.00   100.00
+
+                              Statistics for Table of brand_name by education_level_female
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6      4.0874    0.6649
+                                 Likelihood Ratio Chi-Square    6      4.0110    0.6752
+                                 Mantel-Haenszel Chi-Square     1      0.0911    0.7628
+                                 Phi Coefficient                       0.2260
+                                 Contingency Coefficient               0.2205
+                                 Cramer's V                            0.1598
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     5
+
+                                                   The FREQ Procedure
+
+                                      Table of brand_name by occupation_code_male
+
+                        brand_name     occupation_code_male
+
+                        Frequency|
+                        Percent  |
+                        Row Pct  |
+                        Col Pct  |       1|       2|       3|       4|       5|       6|  Total
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        BIC      |      2 |      5 |      8 |      5 |      4 |      4 |     28
+                                 |   2.50 |   6.25 |  10.00 |   6.25 |   5.00 |   5.00 |  35.00
+                                 |   7.14 |  17.86 |  28.57 |  17.86 |  14.29 |  14.29 |
+                                 |  25.00 |  31.25 |  66.67 |  50.00 |  28.57 |  20.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Gillette |      2 |      4 |      2 |      1 |      6 |     11 |     26
+                                 |   2.50 |   5.00 |   2.50 |   1.25 |   7.50 |  13.75 |  32.50
+                                 |   7.69 |  15.38 |   7.69 |   3.85 |  23.08 |  42.31 |
+                                 |  25.00 |  25.00 |  16.67 |  10.00 |  42.86 |  55.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Schick   |      4 |      7 |      2 |      4 |      4 |      5 |     26
+                                 |   5.00 |   8.75 |   2.50 |   5.00 |   5.00 |   6.25 |  32.50
+                                 |  15.38 |  26.92 |   7.69 |  15.38 |  15.38 |  19.23 |
+                                 |  50.00 |  43.75 |  16.67 |  40.00 |  28.57 |  25.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Total           8       16       12       10       14       20       80
+                                    10.00    20.00    15.00    12.50    17.50    25.00   100.00
+
+                               Statistics for Table of brand_name by occupation_code_male
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    10     15.1893    0.1253
+                                 Likelihood Ratio Chi-Square   10     14.9567    0.1336
+                                 Mantel-Haenszel Chi-Square     1      0.0338    0.8542
+                                 Phi Coefficient                       0.4357
+                                 Contingency Coefficient               0.3995
+                                 Cramer's V                            0.3081
+
+            WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             13:17 Saturday, December 19, 2026     6
+
+                                                   The FREQ Procedure
+
+                                     Table of brand_name by occupation_code_female
+
+                        brand_name     occupation_code_female
+
+                        Frequency|
+                        Percent  |
+                        Row Pct  |
+                        Col Pct  |       1|       2|       3|       4|       5|       6|  Total
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        BIC      |      9 |      5 |      5 |      2 |      4 |      3 |     28
+                                 |  11.25 |   6.25 |   6.25 |   2.50 |   5.00 |   3.75 |  35.00
+                                 |  32.14 |  17.86 |  17.86 |   7.14 |  14.29 |  10.71 |
+                                 |  52.94 |  33.33 |  31.25 |  13.33 |  50.00 |  33.33 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Gillette |      2 |      7 |      5 |      7 |      1 |      4 |     26
+                                 |   2.50 |   8.75 |   6.25 |   8.75 |   1.25 |   5.00 |  32.50
+                                 |   7.69 |  26.92 |  19.23 |  26.92 |   3.85 |  15.38 |
+                                 |  11.76 |  46.67 |  31.25 |  46.67 |  12.50 |  44.44 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Schick   |      6 |      3 |      6 |      6 |      3 |      2 |     26
+                                 |   7.50 |   3.75 |   7.50 |   7.50 |   3.75 |   2.50 |  32.50
+                                 |  23.08 |  11.54 |  23.08 |  23.08 |  11.54 |   7.69 |
+                                 |  35.29 |  20.00 |  37.50 |  40.00 |  37.50 |  22.22 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Total          17       15       16       15        8        9       80
+                                    21.25    18.75    20.00    18.75    10.00    11.25   100.00
+
+                              Statistics for Table of brand_name by occupation_code_female
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    10     11.1607    0.3451
+                                 Likelihood Ratio Chi-Square   10     12.4181    0.2581
+                                 Mantel-Haenszel Chi-Square     1      0.3640    0.5463
+                                 Phi Coefficient                       0.3735
+                                 Contingency Coefficient               0.3499
+                                 Cramer's V                            0.2641
+
+            WARNING: 56% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+

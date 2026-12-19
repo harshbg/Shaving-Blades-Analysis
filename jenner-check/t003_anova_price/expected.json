@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-19T13:17:40.472539Z",
+  "_captured_run_id": "r_095eb6a36ec94274bef90f488ae3db10",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.A6 has 90 observations and 7 variables.",
+    "NOTE: PROCEDURE GLM used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

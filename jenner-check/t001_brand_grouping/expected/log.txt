@@ -1,0 +1,170 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample rows standing in for the merged panel/product table (combined1) that the original builds from local files */
+5          data combined1;
+6            length L5 $60;
+7            input L5 & dollars;
+8            datalines;
+69         ;
+70         run;
+
+NOTE: The data set WORK.COMBINED1 has 60 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         data a1;
+73         set combined1;
+74         if L5='BIC' then brand=1;
+75         else if L5='BIC CLASSIC ORIGINAL' then brand=1;
+76         else if L5='BIC CLASSIC SENSITIVE' then brand=1;
+77         else if L5='BIC LADY SHAVER' then brand=1;
+78         else if L5='BIC METAL' then brand=1;
+79         else if L5='BIC PASTEL' then brand=1;
+80         else if L5='BIC PLUS' then brand=1;
+81         else if L5='BIC SOFTWIN' then brand=1;
+82         else if L5='BIC TWIN SELECT SENSITIVE SKI' then brand=1;
+83         else if L5='BIC TWIN SELECT SILKY TOUCH' then brand=1;
+84         else if L5='BIC TWIN SELECT TOUGH BEARD' then brand=1;
+85         else if L5='FLICKER' then brand=0;
+86         else if L5='GEM' then brand=0;
+87         else if L5='GILLETTE' then brand=2;
+88         else if L5='GILLETTE AGILITY' then brand=2;
+89         else if L5='GILLETTE ATRA' then brand=2;
+90         else if L5='GILLETTE ATRA PLUS' then brand=2;
+91         else if L5='GILLETTE CUSTOM PLUS' then brand=2;
+92         else if L5='GILLETTE CUSTOM PLUS FOR WOME' then brand=2;
+93         else if L5='GILLETTE DAISY PLUS' then brand=2;
+94         else if L5='GILLETTE GOOD NEWS' then brand=2;
+95         else if L5='GILLETTE GOOD NEWS PIVOT PLUS' then brand=2;
+96         else if L5='GILLETTE GOOD NEWS PLUS' then brand=2;
+97         else if L5='GILLETTE MACH3' then brand=2;
+98         else if L5='GILLETTE SENSOR' then brand=2;
+99         else if L5='GILLETTE SENSOR EXCEL' then brand=2;
+100        else if L5='GILLETTE SENSOR EXCEL WOMEN' then brand=2;
+101        else if L5='GILLETTE SENSOR FOR WOMEN' then brand=2;
+102        else if L5='GILLETTE TRAC II' then brand=2;
+103        else if L5='GILLETTE TRAC II PLUS' then brand=2;
+104        else if L5='GILLETTE VENUS' then brand=2;
+105        else if L5='PAL' then brand=0;
+106        else if L5='SCHICK' then brand=3;
+107        else if L5='SCHICK FX DIAMOND' then brand=3;
+108        else if L5='SCHICK INJECTOR' then brand=3;
+109        else if L5='SCHICK PERSONAL TOUCH' then brand=3;
+110        else if L5='SCHICK PROTECTOR' then brand=3;
+111        else if L5='SCHICK SILK EFFECTS' then brand=3;
+112        else if L5='SCHICK SILK EFFECTS PLUS' then brand=3;
+113        else if L5='SCHICK SLIM TWIN' then brand=3;
+114        else if L5='SCHICK SUPER II' then brand=3;
+115        else if L5='SCHICK TRACER' then brand=3;
+116        else if L5='SCHICK TRACER FX' then brand=3;
+117        else if L5='SCHICK TRACER FX SPORT' then brand=3;
+118        else if L5='SCHICK XTREME III' then brand=3;
+119        else if L5='TREET' then brand=0;
+120        else brand = 0;
+121        run;
+
+NOTE: There were 60 observations read from the data set WORK.COMBINED1.
+NOTE: The data set WORK.A1 has 60 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+122
+123        proc freq data=a1;
+124        table brand; run;
+NOTE: There were 60 observations read from the data set WORK.A1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126        data a1;
+127        set a1;
+128        if brand = 0 then delete; run;
+
+NOTE: There were 60 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A1 has 44 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+129
+130        data a1;
+131        set a1;
+132        if L5='BIC' then gender= "unisex";
+133        else if L5='BIC CLASSIC ORIGINAL' then gender="male";
+134        else if L5='BIC CLASSIC SENSITIVE' then gender="male";
+135        else if L5='BIC LADY SHAVER' then gender="female";
+136        else if L5='BIC METAL' then gender="male";
+137        else if L5='BIC PASTEL' then gender="female";
+138        else if L5='BIC PLUS' then gender="male";
+139        else if L5='BIC SOFTWIN' then gender="unisex";
+140        else if L5='BIC TWIN SELECT SENSITIVE SKI' then gender="male";
+141        else if L5='BIC TWIN SELECT SILKY TOUCH' then gender="female";
+142        else if L5='BIC TWIN SELECT TOUGH BEARD' then gender="male";
+143        else if L5='FLICKER' then gender="unisex";
+144        else if L5='GEM' then gender="male";
+145        else if L5='GILLETTE' then gender="unisex";
+146        else if L5='GILLETTE AGILITY' then gender="female";
+147        else if L5='GILLETTE ATRA' then gender="male";
+148        else if L5='GILLETTE ATRA PLUS' then gender="male";
+149        else if L5='GILLETTE CUSTOM PLUS' then gender="male";
+150        else if L5='GILLETTE CUSTOM PLUS FOR WOME' then gender="female";
+151        else if L5='GILLETTE DAISY PLUS' then gender="female";
+152        else if L5='GILLETTE GOOD NEWS' then gender="male";
+153        else if L5='GILLETTE GOOD NEWS PIVOT PLUS' then gender="male";
+154        else if L5='GILLETTE GOOD NEWS PLUS' then gender="male";
+155        else if L5='GILLETTE MACH3' then gender="male";
+156        else if L5='GILLETTE SENSOR' then gender="male";
+157        else if L5='GILLETTE SENSOR EXCEL' then gender="male";
+158        else if L5='GILLETTE SENSOR EXCEL WOMEN' then gender="female";
+159        else if L5='GILLETTE SENSOR FOR WOMEN' then gender="female";
+160        else if L5='GILLETTE TRAC II' then gender="male";
+161        else if L5='GILLETTE TRAC II PLUS' then gender="male";
+162        else if L5='GILLETTE VENUS' then gender="female";
+163        else if L5='PAL' then gender="male";
+164        else if L5='SCHICK' then gender="unisex";
+165        else if L5='SCHICK FX DIAMOND' then gender="unisex";
+166        else if L5='SCHICK INJECTOR' then gender="male";
+167        else if L5='SCHICK PERSONAL TOUCH' then gender="female";
+168        else if L5='SCHICK PROTECTOR' then gender="male";
+169        else if L5='SCHICK SILK EFFECTS' then gender="female";
+170        else if L5='SCHICK SILK EFFECTS PLUS' then gender="female";
+171        else if L5='SCHICK SLIM TWIN' then gender="unisex";
+172        else if L5='SCHICK SUPER II' then gender="male";
+173        else if L5='SCHICK TRACER' then gender="male";
+174        else if L5='SCHICK TRACER FX' then gender="unisex";
+175        else if L5='SCHICK TRACER FX SPORT' then gender="male";
+176        else if L5='SCHICK XTREME III' then gender="unisex";
+177        else if L5='TREET' then gender="male";
+178        else if L5='VALET' then gender="male";
+179        else gender=0;
+180        drop L5;
+181        run;
+NOTE: Numeric values have been converted to character values at the places given by: (Line):(Column).
+      179:13
+
+NOTE: There were 44 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A1 has 44 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+182
+183        proc print data=a1 (obs=10);run;
+
+NOTE: There were 10 observations read from the data set WORK.A1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
